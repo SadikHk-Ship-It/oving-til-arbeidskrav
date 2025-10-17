@@ -1,0 +1,63 @@
+body {
+  background-color: #555555;
+}
+
+/* Hoved-layout for siden */
+.page-layout {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 2rem;
+  margin: 2rem;
+}
+
+/* Venstre kolonne (new task form) */
+.new-task-section {
+  flex: 0 0 280px;
+}
+
+/* Høyre kolonne (tasks) */
+.task-list-section {
+  flex: 1;
+}
+
+/* Form-stil */
+.task-form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1rem;
+  background: #6b6b6b;
+  padding: 1.5rem;
+  border-radius: 10px;
+  max-width: 250px;
+}
+
+.task-form div {
+  display: flex;
+  flex-direction: column;
+}
+
+.task-form strong {
+  margin-bottom: 0.3rem;
+}
+
+.task-form input,
+.task-form select,
+.task-form button {
+  font-size: 1rem;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 5px;
+}
+
+.task-form button {
+  background: #ffffff;
+  color: #000000;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.task-form button:hover {
+  background: #dcdcdc;
+}

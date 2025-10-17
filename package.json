@@ -1,0 +1,38 @@
+{
+  "name": "oving-3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "prettier --check .",
+    "prepare": "husky",
+    "dev": "vite",
+    "start": "cd server && npm start",
+    "postinstall": "cd server && npm install --include=dev",
+    "build": "vite build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Phankev24/oving-3.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Phankev24/oving-3/issues"
+  },
+  "homepage": "https://github.com/Phankev24/oving-3#readme",
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "prettier": "^3.6.2",
+    "vite": "^7.1.10"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.19.5",
+    "@vitejs/plugin-react": "^5.0.4",
+    "hono": "^4.9.12",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.4"
+  }
+}
